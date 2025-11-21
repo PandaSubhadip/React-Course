@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@layer base {
+  :root {
+    --bg-dark: #22223b;
+    --bg-dark2: #4a4e69;
+  }
+}
+
+.bg-bgDark {
+  background-color: var(--bg-dark);
+}
+
+.bg-bgDark2 {
+  background-color: var(--bg-dark2);
+}
